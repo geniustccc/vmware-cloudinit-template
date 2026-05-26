@@ -1,0 +1,17 @@
+# metadata.yaml
+instance-id: "cloudinit-test" 
+local-hostname: "cloudinit"
+cloud-name: "vSphere"
+network:
+  version: 2
+  ethernets:
+    ens160:
+      match:
+        name: ens*
+      addresses:
+        - 192.168.10.200/24              
+      gateway4: 192.168.10.1           
+      nameservers:
+        addresses:
+          - 223.5.5.5
+          - 224.6.6.6

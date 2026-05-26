@@ -1,0 +1,6 @@
+# vCenter 连接配置
+vcenter:
+  host: "your_vcenter_host"
+  port: 443
+  username: "your_username"
+  password: "your_password"

@@ -1,0 +1,13 @@
+# userdata.yaml
+#cloud-config
+hostname: cloudinit
+manage_etc_hosts: true
+package_update: true
+packages:
+  - curl
+  - vim
+  - net-tools
+runcmd:
+  - [ systemctl, restart, ssh ]
+  - [ echo, "Cloud-init finished at $(date)", ">>", "/var/log/cloud-init-done.log" ]
+final_message: "System is up! hostname: $hostname, IP: 192.168.10.200"
