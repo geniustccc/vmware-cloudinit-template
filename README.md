@@ -2,6 +2,10 @@
 
 一套用于 vSphere 环境的虚拟机自动化工具集，支持通过 Cloud-Init 实现虚拟机克隆和自动初始化配置。
 
+## 📖 使用说明
+
+> 💡 **具体使用说明详见**: [VMware Cloud-Init 模板制作与使用指南](https://geniustccc.cn/article/devops/vmware/vmware-cloudinit-template.html)
+
 ## 📋 功能特性
 
 - ✅ **查看模板列表** - 获取 vCenter 中所有虚拟机模板
@@ -68,9 +72,7 @@ vcenter:
   password: "your_password"
 ```
 
-## 📖 使用说明
 
-> 💡 **具体使用说明详见**: [VMware Cloud-Init 模板制作与使用指南](https://geniustccc.cn/article/devops/vmware/vmware-cloudinit-template.html)
 
 ### 1. 查看可用模板
 
