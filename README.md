@@ -70,6 +70,8 @@ vcenter:
 
 ## 📖 使用说明
 
+> 💡 **具体使用说明详见**: [VMware Cloud-Init 模板制作与使用指南](https://geniustccc.cn/article/devops/vmware/vmware-cloudinit-template.html)
+
 ### 1. 查看可用模板
 
 列出 vCenter 中所有的虚拟机模板：
